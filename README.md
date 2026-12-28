@@ -24,7 +24,9 @@ Source: Zenodo Record 6466204.
 The following ROC AUC scores were obtained in a single experimental run.
 
 | Model | 2-prong Signal | 3-prong Signal |
+
 | Isolation Forest | 0.849 | 0.741 |
+
 | Autoencoder (Bottleneck = 1) | 0.753 | 0.592 | 
 
 # ROC Curve-2-prong Signal
